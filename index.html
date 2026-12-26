@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M_BUILD_COMPANY | Uylar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">M_BUILD_COMPANY</div>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#houses">Sotiladigan uylar</a>
+        <a href="#rentals">Ijaraga uylar</a>
+        <a href="#about">Biz haqimizda</a>
+    </nav>
+
+    <button class="login-btn" onclick="openLogin()">
+        Tizimga kirish
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Orzuingizdagi uyni toping</h1>
+        <p>Sotib olish va ijaraga olish uchun eng yaxshi uylar</p>
+        <a href="#houses" class="hero-btn">Uylarni ko'rish</a>
+    </div>
+</section>
+
+<!-- HOUSES FOR SALE -->
+
+<section class="houses-section" id="houses">
+
+    <div class="section-title">
+        <h2>Bizning uylarimiz</h2>
+        <p>Sotib olish uchun o'zingizga mos uyni tanlang</p>
+    </div>
+
+    <div class="houses-container" id="housesContainer"></div>
+
+</section>
+
+<!-- RENTAL COTTAGES -->
+
+<section class="houses-section rentals-section" id="rentals">
+
+    <div class="section-title">
+        <h2>Ijaraga beriladigan uylar</h2>
+        <p>Toshkent shahridagi 12 ta dam olish uyi va kottej</p>
+    </div>
+
+    <div class="houses-container" id="rentalsContainer"></div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+    <h2>Biz haqimizda</h2>
+    <p>
+        M_BUILD_COMPANY — sizning orzuingizdagi uyni
+        topishingizga yordam beradigan kompaniya.
+        Biz sotiladigan va ijaraga beriladigan uylarni taklif qilamiz.
+    </p>
+</section>
+
+<footer>
+    <h3>M_BUILD_COMPANY</h3>
+    <p>© 2027 Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<!-- LOGIN MODAL -->
+
+<div class="modal" id="loginModal">
+    <div class="modal-content">
+
+        <button class="close" onclick="closeModal()">×</button>
+
+        <h2 id="authTitle">Tizimga kirish</h2>
+        <p id="authDescription">Davom etish uchun hisobingizga kiring</p>
+
+        <form id="authForm">
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Ismingiz"
+                class="name-field"
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email manzilingiz"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Parolingiz"
+                required
+                minlength="6"
+            >
+
+            <button type="submit" id="authSubmit">
+                Kirish
+            </button>
+
+        </form>
+
+        <p class="switch-auth" id="switchAuth">
+            Hisobingiz yo'qmi?
+            <span onclick="switchMode()">Ro'yxatdan o'tish</span>
+        </p>
+
+        <p id="authMessage"></p>
+
+    </div>
+</div>
+
+<!-- DETAILS MODAL -->
+
+<div class="modal" id="detailsModal">
+    <div class="modal-content details-content">
+
+        <button class="close" onclick="closeDetails()">×</button>
+
+        <div id="detailsInformation"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
